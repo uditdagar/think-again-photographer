@@ -37,7 +37,7 @@ if uploaded_file:
             }
 
             response = requests.post(
-                "http://127.0.0.1:8000/analyze",
+                "https://think-again-photographer.onrender.com/analyze",
                 files=files,
                 data=data
             )
